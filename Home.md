@@ -1,4 +1,4 @@
-This is the Source code for the Course hosted on [Studymash - Angular 8 with ASP Net Core WebAPI](https://studymash.com/our-courses/web-development/learn-angular-8-and-aspnet-core-webapi-step-by-step/) 
+This course is hosted on [Studymash - Angular 8 with ASP Net Core WebAPI](https://studymash.com/our-courses/web-development/learn-angular-8-and-aspnet-core-webapi-step-by-step/) 
 # About this course
 These are 2 of the hottest frameworks right now for the ‘back-end’ (Microsoft’s ASP.NET Core) and the ‘front-end’ (Google’s Angular) and are well worth spending the time to learn.
 
